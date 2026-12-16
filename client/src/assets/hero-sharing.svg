@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="800" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E9F5EE"/>
+      <stop offset="100%" stop-color="#D2EBDD"/>
+    </linearGradient>
+    <linearGradient id="tableGrad" x1="0" y1="320" x2="800" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1B4332"/>
+      <stop offset="100%" stop-color="#143326"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="540" fill="url(#bgGrad)"/>
+  <circle cx="670" cy="110" r="85" fill="#95D5B2" opacity="0.45"/>
+  <circle cx="110" cy="120" r="65" fill="#40916C" opacity="0.16"/>
+  <path d="M0 360 Q400 320 800 360 L800 540 L0 540 Z" fill="url(#tableGrad)"/>
+  <!-- Community Table & Plates -->
+  <ellipse cx="400" cy="395" rx="280" ry="62" fill="#2D6A4F"/>
+  <!-- Left Meal Box -->
+  <rect x="165" y="295" width="135" height="90" rx="14" fill="#FFFFFF" stroke="#1B4332" stroke-width="3"/>
+  <rect x="180" y="310" width="52" height="60" rx="8" fill="#FDE68A"/>
+  <rect x="240" y="310" width="45" height="27" rx="6" fill="#95D5B2"/>
+  <rect x="240" y="343" width="45" height="27" rx="6" fill="#FCA5A5"/>
+  <!-- Center Bowl / Plate -->
+  <circle cx="400" cy="335" r="82" fill="#FFFFFF" stroke="#1B4332" stroke-width="4"/>
+  <circle cx="400" cy="335" r="62" fill="#FAF9F6" stroke="#95D5B2" stroke-width="3"/>
+  <circle cx="385" cy="322" r="22" fill="#F59E0B"/>
+  <circle cx="422" cy="328" r="18" fill="#40916C"/>
+  <circle cx="398" cy="355" r="20" fill="#EF4444" opacity="0.85"/>
+  <path d="M372 308 Q400 290 428 308" stroke="#1B4332" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <!-- Right Produce Basket -->
+  <rect x="515" y="295" width="130" height="86" rx="14" fill="#D97706"/>
+  <rect x="515" y="325" width="130" height="10" fill="#B45309"/>
+  <circle cx="552" cy="292" r="22" fill="#EF4444"/>
+  <circle cx="585" cy="285" r="24" fill="#40916C"/>
+  <circle cx="615" cy="295" r="20" fill="#FBBF24"/>
+  <!-- Caring Hands / Heart Emblem above -->
+  <circle cx="400" cy="145" r="66" fill="#FFFFFF" opacity="0.92"/>
+  <path d="M400 182 C400 182 356 154 356 126 C356 112 368 102 381 102 C390 102 397 107 400 113 C403 107 410 102 419 102 C432 102 444 112 444 126 C444 154 400 182 400 182 Z" fill="#40916C"/>
+  <path d="M387 132 C394 121 408 119 415 126 C408 136 396 140 387 132 Z" fill="#95D5B2"/>
+  <text x="400" y="242" text-anchor="middle" font-family="Poppins, sans-serif" font-size="22" font-weight="700" fill="#1B4332">Share Food. Spread Happiness.</text>
+</svg>
